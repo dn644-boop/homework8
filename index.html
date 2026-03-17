@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</head>
+
+<div style="padding: 10px;" style="gap: 10px;">
+<div class="bg-success bg-gradient w-50 p-5 text-dark" style="padding: 30px;">
+    <div style="text-align: center; font-family: papyrus;"><h1 class ="title" draggable="true">
+        Davis Nguyen's Portfolio
+    </h1></div>
+</div>
+
+<div class="bg-info bg-gradient w-50 p-5 text-dark" style="padding: 10px; font-family: Georgia;">
+
+<ul class="nav navbar-nav" style="position: sticky; top: 10px; z-index: 1000;">
+  <div class="bg-warning bg-gradient w-50 p-5 text-dark" style="padding: 20px;">
+  <li><a href="#section0">Summary</a></li>
+  <li><a href="#section1">Skills</a></li>
+  <li><a href="#section2">Projects</a></li>
+  <li><a href="#section3">Education</a></li>
+  <li><a href="#section4">Resume</a></li>
+  </div>  
+</ul>
+
+
+
+<div class="container">
+<a><button type="button" onclick="Greeting()" class="btn">Get Another Greeting</button></a>
+
+<div id="section0">
+    <div class="row">
+        <h1 style="background-color: yellow; padding: 10px;">Summary</h1>
+        <div class="col-sm-4" class="card" style="border: 5px solid orangered; background-color: orange;">
+            <div class="card-body">
+                <h2 class="card-title">Cybersecurity Major</h2>
+                    <p1 class="card-text">My name is Davis Nguyen, and I love both playing and making video games. That's why I've learned C# and GDScript in order to be able to code my own games.</p1>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="section1">
+<div class="row">
+<h1 style="background-color: yellow; padding: 10px;">Some Skills I have</h1>
+<div class="col-sm-4" class="card" style="border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title">Coding:</h2>
+        <ul>
+            <li class="card-text">Python knowledge</li>
+            <li class="card-text">C# capabilities</li>
+            <li class="card-text">GDScript scripting ability</li>
+            <li class="card-text">HTML (Currently learning)</li>
+            <li class="card-text">Good at journaling coding progress</li>
+        </ul>
+</div>
+<div class="col-sm-4" class="card" style="border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title">Writing:</h2>
+        <ul>
+            <li class="card-text">I am good at <i>creative writing.</i></li>
+            <li class="card-text">I am good at <i>writing essays.</i></li>
+            <li class="card-text">I am good at <i>writing comedic situations.</i></li>
+        </ul>
+</div>
+<div class="col-sm-4" class="card" style="border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title">Presentation:</h2>
+        <ul>
+            <li class="card-text">Goodish voice</li>
+            <li class="card-text">Makes presentations interesting</li>
+            <li class="card-text">Good at making slides</li>
+            <li class="card-text">I dance sometimes</li>
+        </ul>
+</div>
+<div class="col-sm-4" class="card" style="border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title">What are your skills?</h2>
+    <form action="/action_page.php">
+        <label for="skill">Enter a skill:</label>
+        <input type="text" id="skill" name="skill"><br><br>
+        <a><button type="button" onclick="RecordSkill()" class="btn">Submit</button></a>
+    </form>
+</div>
+</div>
+</div>
+
+<div id="section2">
+<div class="row">
+<h1 style="background-color: yellow; padding: 10px;">Projects I did</h1>
+<div class="col-sm-4" class="card" style="width: inherit; border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title" id = project-title-1>Project SeiCARDS:</h2>
+        <p1 class="card-text" id = project-text-1>This was a little card game that I made in the <b>Godot</b> engine. It taught a lot about the entire process of making <b>video games</b> and I now know how to code in <u>GDScript</u> because of it</p1>
+        <br><p1 class="card-text" id = project-deadline-1></p1>
+        <br><p1 class="card-text" id = project-passed-1></p1>
+        <br><img style = "width: 36rem;" src="https://img.itch.zone/aW1nLzIzMzgyODkyLnBuZw==/315x250%23c/P%2BEnlN.png" alt="Game Title Screen">
+        <img style = "width: 36rem;" src="https://img.itch.zone/aW1hZ2UvMzkyMTU0MC8yMzM4MzA1MC5wbmc=/794x1000/9zZeOp.png" alt="Deck Building Menu">
+</div>
+
+<div class="col-sm-4" class="card" style="width: inherit; border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title" id = project-title-2>Unnamed shoot em up game:</h2>
+        <p1 class="card-text" id = project-text-2>This is the <i>project</i> that I am currently sinking my time into. It is a game in the <i>shoot em up</i> genre, which I making in the Godot engine. This time, I am using the <u>C#</u> language to code all of its features</p1>
+        <br><p1 class="card-text" id = project-deadline-2></p1>
+        <br><p1 class="card-text" id = project-passed-2></p1>
+        <br><img style = "width: 36rem;" src="images/Screenshot 2026-01-26 230049.png" alt="Weapon Select Screen" >
+        <img style = "width: 36rem;" src="images/Screenshot 2026-01-26 232057.png" alt="Sick Gameplay">
+</div>
+
+<div class="col-sm-4" class="card" style="width: inherit; border: 5px solid orangered; background-color: orange;">
+    <h2 class="card-title" id = project-title-3>Project that doesn't exist simulator:</h2>
+        <p1 class="card-text" id = project-text-3>This is a project that I am also working on that is about a guy who has to make up a project that doesn't exist and having to flub his way through work by pretending to work on it</p1>
+        <br><p1 class="card-text" id = project-deadline-3></p1>
+        <br><p1 class="card-text" id = project-passed-3></p1>
+        <br><a><button type="button" onclick="CalculateDeadline()" class="btn">Calculate Days til deadline</button></a>
+</div>
+</div>
+</div>
+
+<div id="section3">
+<div class="row">
+<h1 style="background-color: yellow; padding: 10px;">Schooling and experience</h1>
+    <table class="table" style = "width: 50%" id ="school-table">
+        <thead>
+        <tr>
+            <th scope="col">School</th>
+            <th scope="col">Years Spent</th>
+            <th scope="col">How it felt</th>
+        </tr>
+    </table>
+    <br><a><button type="button" onclick="CreateTable()" class="btn">Make Table</button></a>
+    <h2>High School</h2>
+        <p1>I graduated high school at <i>Heritage Academy Laveen</i>, which offered tons of <u>dual</u> enrollement, and since I took a lot of those classes, I'm technically a sophemore in terms of credits despite only attending NAU for one semester thus far</p1>
+ 
+        <br><p2>Many of my classes dealt with computers and programming, so I know a thing or two about those. Even before high school, I had experience with code as my <b>middle school</b> also taught me some stuff</p2>
+</div>
+</div>
+
+<div id="section4">
+<div class="row">
+<h1 style="background-color: yellow; padding: 10px;">My resume:</h1>
+    <h2>Download: </h2>
+    <a href="images/resume.txt" download><button type="button" onclick="DownloadButtonPressed()" class="btn">My Resume</button></a>
+    <br><p1 class="card-text" id = download-counter>Times Downloaded: 0</p1>
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="bg-success bg-gradient w-50 p-5 text-dark" style="padding: 10px; font-family: 'Segoe UI';">
+<div class="container">
+    <div class="row">
+        <h1>Some ways to reach me if you so wish to:</h1>
+            <div class="col-sm-4">
+            <h2>Phone:</h2>
+                <p1>602-***-****</p1>
+            </div>
+
+            <div class="col-sm-4">
+            <h2>Socials:</h2>
+                <p1>Instagram: <a href="https://www.instagram.com/randemdodo/"><u>@randemdodo</u></a></p1></div>
+            </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
